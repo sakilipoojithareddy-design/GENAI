@@ -1,3 +1,4 @@
+
 # WEEK 7 – Next Token Prediction and Probability Analysis
 
 ## 1. Aim
@@ -118,4 +119,3 @@ The application demonstrates how the model predicts the next token for factual a
 ## 10. Result
 
 Successfully developed a Next Token Prediction application using the DistilGPT-2 pre-trained language model. The application converts input text into tokens, calculates next-token probabilities using the Softmax function, and displays the Top-K predicted tokens with their token IDs, logits, and probabilities.
-
